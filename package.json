@@ -1,0 +1,30 @@
+{
+  "name": "mongodb-workshop",
+  "version": "1.0.0",
+  "description": "MongoDB hands-on workshop for interns",
+  "main": "src/index.ts",
+  "scripts": {
+    "populate": "tsx src/populate.ts",
+    "test": "node --test --test-concurrency=1 --import tsx src/test/*.test.ts",
+    "test:watch": "node --test --watch --import tsx src/test/*.test.ts",
+    "docker:up": "docker-compose up -d",
+    "docker:down": "docker-compose down",
+    "build": "tsc",
+    "dev": "tsx watch src/index.ts"
+  },
+  "keywords": ["mongodb", "workshop", "interns", "learning"],
+  "author": "Company Team",
+  "license": "MIT",
+  "dependencies": {
+    "mongoose": "^8.0.3"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "tsx": "^4.6.0",
+    "typescript": "^5.3.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
+
